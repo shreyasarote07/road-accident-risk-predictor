@@ -1,0 +1,5 @@
+Model,Threshold,ROC_AUC,Accuracy,Precision,Recall,F1
+Gaussian Naive Bayes,0.3,0.536,0.524,0.319,0.521,0.395
+Gradient Boosting,0.3,0.527,0.532,0.314,0.479,0.379
+Logistic Regression,0.3,0.523,0.526,0.317,0.513,0.392
+Random Forest,0.5,0.522,0.55,0.316,0.436,0.366
